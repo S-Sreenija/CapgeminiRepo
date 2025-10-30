@@ -1,0 +1,6 @@
+Git init
+Git status
+Git add.
+Git commit -m "message"
+Git push
+Git branch
